@@ -24,17 +24,17 @@
     "prepare": "simple-git-hooks"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^26.6.6",
-    "eslint": "^10.14.0",
-    "globals": "^17.14.0",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.10",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2",
     "simple-git-hooks": "^2.14.0",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.72.1"
+    "typescript-eslint": "^8.74.0"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm exec lint-staged"
